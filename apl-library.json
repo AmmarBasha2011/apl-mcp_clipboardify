@@ -1,20 +1,20 @@
 {
-  "name": "mcp_clipboardify",
-  "package": "mcp-clipboardify",
-  "version": "1.0.0",
-  "title": "مكتبة mcp_clipboardify — مكتبة mcp_clipboard_server للغة APL للغة APL",
-  "description": "مكتبة mcp_clipboard_server للغة APL. كلمات عربية للغة APL تلف حزمة mcp_clipboard_server.",
-  "entry": "mcp_clipboardify_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mcp-clipboardify"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mcp_clipboardify"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mcp_clipboardify"
+ "name": "mcp_clipboardify",
+ "package": "mcp-clipboardify",
+ "version": "1.0.0",
+ "title": "مكتبة mcp_clipboardify للغة APL",
+ "description": "مكتبة mcp_clipboard_server للغة APL. كلمات عربية للغة APL تلف حزمة mcp_clipboard_server.",
+ "entry": "mcp_clipboardify_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mcp-clipboardify"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mcp_clipboardify"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mcp_clipboardify"
 }
